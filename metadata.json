@@ -1,0 +1,6 @@
+{
+  "name": "Aura Luxury Real Estate Platform",
+  "description": "An ultra-premium, interactive platform for a luxury real estate agency featuring faceted property explorers, automated mortgage appraiser studios, personalized matchmakers, and an integrated Agent and Broker Panel powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
